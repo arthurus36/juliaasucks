@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Juliaa</title>
+<style>
+  :root{
+    --mac-white:#ffffff;
+    --mac-black:#000000;
+    --mac-gray:#c0c0c0;
+    --desktop:#8a8a8a;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html,body{height:100%}
+  body{
+    background:var(--desktop);
+    /* classic dotted desktop pattern */
+    background-image:radial-gradient(var(--mac-white) 0.5px, transparent 0.5px);
+    background-size:3px 3px;
+    display:flex;align-items:center;justify-content:center;
+    min-height:100%;padding:24px;
+    font-family:"Geneva","Chicago","Lucida Grande",Verdana,sans-serif;
+  }
+
+  .window{
+    width:100%;max-width:440px;
+    background:var(--mac-white);
+    border:2px solid var(--mac-black);
+    box-shadow:3px 3px 0 var(--mac-black);
+  }
+
+  /* classic striped title bar */
+  .titlebar{
+    height:20px;
+    border-bottom:2px solid var(--mac-black);
+    display:flex;align-items:center;
+    background:repeating-linear-gradient(
+      to bottom,
+      var(--mac-black) 0, var(--mac-black) 1px,
+      var(--mac-white) 1px, var(--mac-white) 2px
+    );
+    position:relative;
+  }
+  /* close box */
+  .closebox{
+    width:11px;height:11px;background:var(--mac-white);
+    border:1.5px solid var(--mac-black);margin-left:6px;
+  }
+  .title{
+    position:absolute;left:0;right:0;text-align:center;
+    background:var(--mac-white);padding:0 8px;margin:0 auto;width:fit-content;
+    font-size:12px;font-weight:bold;line-height:20px;
+  }
+
+  /* content area with a faux scrollbar on the right, like the screenshot */
+  .body{display:flex}
+  .text{
+    flex:1;
+    padding:16px 18px;
+    text-align:center;
+    font-size:15px;
+    line-height:1.55;
+    color:var(--mac-black);
+    font-weight:bold;
+  }
+  .scrollbar{
+    width:16px;
+    border-left:2px solid var(--mac-black);
+    background:repeating-linear-gradient(
+      45deg,
+      var(--mac-white) 0, var(--mac-white) 2px,
+      var(--mac-gray) 2px, var(--mac-gray) 4px
+    );
+    display:flex;flex-direction:column;justify-content:space-between;
+  }
+  .arrow{
+    height:16px;background:var(--mac-white);
+    border-bottom:2px solid var(--mac-black);
+    display:flex;align-items:center;justify-content:center;font-size:9px;
+  }
+  .arrow.down{border-bottom:none;border-top:2px solid var(--mac-black)}
+</style>
+</head>
+<body>
+  <div class="window">
+    <div class="titlebar">
+      <div class="closebox"></div>
+      <div class="title">Juliaa</div>
+    </div>
+    <div class="body">
+      <p class="text">
+        Hi, my name is Juliaa and I am 14 years old, I am lesbian I love technology,
+        I am currently programming a discord bot called juliaa.py, also I have my own
+        Discord server called Republic of Cherry Blossom, so that's cool, I love tea
+        and gaming, that's all for now.
+      </p>
+      <div class="scrollbar">
+        <div class="arrow up">▲</div>
+        <div class="arrow down">▼</div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
